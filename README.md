@@ -32,3 +32,7 @@ Apache License 2.0. See [LICENSE](LICENSE).
 ## Code of Conduct
 
 See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
