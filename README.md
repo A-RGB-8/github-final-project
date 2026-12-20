@@ -28,3 +28,7 @@ No dependencies, just Python 3.
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
+
+## Code of Conduct
+
+See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
