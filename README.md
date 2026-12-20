@@ -24,3 +24,7 @@ Compound interest: 104.94 (total 1104.94, monthly)
 - Compound: `P * (1 + r/n)^(n*t) - P` (n = 12, monthly)
 
 No dependencies, just Python 3.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
