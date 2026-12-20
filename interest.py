@@ -13,9 +13,14 @@ def compound_interest(principal, rate, years, times_per_year=12):
 
 
 if __name__ == "__main__":
-    p = float(input("Principal: "))
-    r = float(input("Annual rate (%): "))
-    t = float(input("Years: "))
+    try:
+        p = float(input("Principal: "))
+        r = float(input("Annual rate (%): "))
+        t = float(input("Years: "))
+    except ValueError:
+        raise SystemExit("Error: please enter numbers only.")
+    if p < 0 or r < 0 or t < 0:
+        raise SystemExit("Error: values cannot be negative.")
 
     simple = simple_interest(p, r, t)
     compound = compound_interest(p, r, t)
