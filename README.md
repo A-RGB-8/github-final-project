@@ -18,6 +18,14 @@ Simple interest:   100.00 (total 1100.00)
 Compound interest: 104.94 (total 1104.94, monthly)
 ```
 
+## Bash version
+
+```
+./simple-interest.sh
+```
+
+Prompts for principal, rate of interest and time period, then prints the simple interest and total.
+
 ## Formulas
 
 - Simple: `P * r * t`
