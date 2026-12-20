@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 # Simple interest calculator: SI = (P * R * T) / 100
 
+export LC_ALL=C  # consistent decimal point
+
 read -rp "Principal: " principal
 read -rp "Rate of interest (% per year): " rate
 read -rp "Time period (years): " time
